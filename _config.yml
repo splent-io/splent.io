@@ -8,7 +8,7 @@ baseurl: ""
 lang: en
 
 docs_url: "https://docs.splent.io"
-github_url: "https://github.com/diverso-lab"
+forge_url: "https://git.splent.io/splent-io"
 
 permalink: pretty
 
@@ -36,8 +36,7 @@ author:
 social:
   name: SPLENT
   links:
-    - https://github.com/diverso-lab
-    - https://github.com/splent-io
+    - https://git.splent.io/splent-io
 
 twitter:
   card: summary_large_image
