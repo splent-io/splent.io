@@ -7,23 +7,23 @@
 
   <div class="relative mx-auto max-w-6xl px-5 py-28 sm:py-36">
     <div class="max-w-2xl">
-      <div class="text-[12.5px] font-medium uppercase tracking-[0.18em] text-brand-200">Three pieces, one system</div>
+      <div class="text-[12.5px] font-medium uppercase tracking-[0.18em] text-brand-200">Four pieces, one system</div>
       <h2 class="mt-4 text-[34px] sm:text-5xl leading-[1.05] font-semibold tracking-[-0.025em] gradient-text">
         An ecosystem designed to compose.
       </h2>
       <p class="mt-5 text-[16.5px] text-white/60 leading-relaxed">
-        Framework, CLI and Cache work as a single toolkit. Each one is independent,
-        but together they turn your variability model into a deployable product.
+        Framework, CLI, Cache and Marketplace work as a single toolkit. Each one is
+        independent, but together they turn your variability model into a deployable product.
       </p>
     </div>
 
-    <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-5">
+    <div class="mt-14 grid grid-cols-1 md:grid-cols-2 gap-5">
       <div class="relative rounded-3xl border border-white/10 bg-gradient-to-b from-brand-500/25 to-brand-700/10 p-7 backdrop-blur hover-lift ring-1 ring-brand-500/30 overflow-hidden">
         <div class="absolute inset-0 -z-10 bg-ink-800/60"></div>
         <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60">Runtime</div>
         <h3 class="mt-3 text-[22px] font-semibold tracking-tight">SPLENT Framework</h3>
         <p class="mt-3 text-[14.5px] leading-relaxed text-white/70">
-          Feature discovery, composition, configuration layering and template resolution — inside Flask.
+          Feature discovery, composition, configuration layering and template resolution, inside Flask.
         </p>
         <ul class="mt-6 space-y-2 text-[13.5px] text-white/75">
           <li class="flex items-start gap-2"><span class="mt-[7px] h-1 w-1 rounded-full bg-white/50"></span><span>Blueprints, services, repositories, seeders</span></li>
@@ -59,6 +59,23 @@
           <li class="flex items-start gap-2"><span class="mt-[7px] h-1 w-1 rounded-full bg-white/50"></span><span>Source-of-truth lock</span></li>
         </ul>
       </div>
+
+      <a href="{{ site.marketplace_url }}" class="group relative block rounded-3xl border border-white/10 bg-gradient-to-b from-amber-450/20 to-brand-500/10 p-7 backdrop-blur hover-lift ring-1 ring-white/15 overflow-hidden">
+        <div class="absolute inset-0 -z-10 bg-ink-800/60"></div>
+        <div class="flex items-center justify-between">
+          <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60">Registry</div>
+          <span class="inline-flex items-center gap-1 text-[12px] font-medium text-white/60 group-hover:text-white transition-colors">marketplace.splent.io<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></span>
+        </div>
+        <h3 class="mt-3 text-[22px] font-semibold tracking-tight">SPLENT Marketplace</h3>
+        <p class="mt-3 text-[14.5px] leading-relaxed text-white/70">
+          Where features and product lines are published and found. Browse the catalog, configure a product from its variability model, and publish your own.
+        </p>
+        <ul class="mt-6 space-y-2 text-[13.5px] text-white/75">
+          <li class="flex items-start gap-2"><span class="mt-[7px] h-1 w-1 rounded-full bg-white/50"></span><span>Feature catalog with contracts</span></li>
+          <li class="flex items-start gap-2"><span class="mt-[7px] h-1 w-1 rounded-full bg-white/50"></span><span>UVL configurator for every product line</span></li>
+          <li class="flex items-start gap-2"><span class="mt-[7px] h-1 w-1 rounded-full bg-white/50"></span><span>Publishing with splent login and spl:publish</span></li>
+        </ul>
+      </a>
     </div>
   </div>
 </section>
