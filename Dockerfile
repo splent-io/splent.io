@@ -22,7 +22,9 @@ RUN apt-get update -qq && \
 RUN git config --global --add safe.directory /usr/src/app
 
 # Ruby deps (cached layer)
-COPY Gemfile ./
+# The lock file too: without it the image resolves its own gem versions,
+# and the lock the bind mount then brings in disagrees with them.
+COPY Gemfile Gemfile.lock ./
 RUN gem install bundler && bundle install
 
 # Node deps (cached layer)

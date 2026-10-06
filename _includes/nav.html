@@ -1,31 +1,114 @@
 {%- comment -%}
-  Floating pill navbar (glass-light on scroll). Logo left, section links
-  middle (md+), Docs + Source buttons right.
+  Floating pill navbar (glass-light). From lg up the pill shows the logo, the
+  section links and the Marketplace, Docs and Source buttons. Below lg it keeps
+  the logo plus a menu button that opens a panel with every link.
 {%- endcomment -%}
+{%- capture icon_external -%}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>{%- endcapture -%}
+{%- capture icon_source -%}<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2c-3.34.73-4.04-1.61-4.04-1.61-.54-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.39 1.24-3.23-.13-.3-.54-1.53.11-3.18 0 0 1-.32 3.3 1.23a11.49 11.49 0 0 1 6 0c2.28-1.55 3.28-1.23 3.28-1.23.66 1.65.25 2.88.12 3.18.77.84 1.24 1.92 1.24 3.23 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>{%- endcapture -%}
 <header class="fixed top-0 inset-x-0 z-50">
-  <div class="mx-auto max-w-6xl px-4 pt-4">
-    <nav class="glass-light flex items-center justify-between rounded-full px-4 py-2.5 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.12)]">
+  <nav aria-label="Main" class="mx-auto max-w-6xl px-4 pt-4">
+    <div class="glass-light flex items-center justify-between rounded-full px-4 py-2.5 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.12)]">
       <a href="{{ '/' | relative_url }}" aria-label="SPLENT home" class="flex items-center gap-2">
         <img src="{{ '/splent_logo_dark.svg' | relative_url }}" alt="SPLENT" height="26" style="height: 26px; width: auto;" draggable="false">
       </a>
 
-      <ul class="hidden md:flex items-center gap-7 text-[13.5px] text-ink-700">
+      <ul class="hidden lg:flex items-center gap-7 text-[13.5px] text-ink-700">
         <li><a href="#features" class="text-ink-600/80 hover:text-ink-900 transition-colors">Features</a></li>
         <li><a href="#pillars" class="text-ink-600/80 hover:text-ink-900 transition-colors">Ecosystem</a></li>
         <li><a href="#how" class="text-ink-600/80 hover:text-ink-900 transition-colors">How it works</a></li>
         <li><a href="#why" class="text-ink-600/80 hover:text-ink-900 transition-colors">Why SPLENT</a></li>
       </ul>
 
-      <div class="flex items-center gap-2">
-        <a href="{{ site.docs_url }}" class="hidden sm:inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-medium text-ink-700 hover:bg-black/5 transition">
+      <div class="hidden lg:flex items-center gap-2">
+        <a href="{{ site.marketplace_url }}" class="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-medium text-ink-700 hover:bg-black/5 transition">
+          Marketplace
+          {{ icon_external }}
+        </a>
+        <a href="{{ site.docs_url }}" class="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-medium text-ink-700 hover:bg-black/5 transition">
           Docs
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          {{ icon_external }}
         </a>
         <a href="{{ site.forge_url }}" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-ink-900 px-3.5 py-1.5 text-[13px] font-medium text-white hover:bg-ink-800 transition">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2c-3.34.73-4.04-1.61-4.04-1.61-.54-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.39 1.24-3.23-.13-.3-.54-1.53.11-3.18 0 0 1-.32 3.3 1.23a11.49 11.49 0 0 1 6 0c2.28-1.55 3.28-1.23 3.28-1.23.66 1.65.25 2.88.12 3.18.77.84 1.24 1.92 1.24 3.23 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+          {{ icon_source }}
           Source
         </a>
       </div>
-    </nav>
-  </div>
+
+      <button type="button" id="site-menu-button" aria-controls="site-menu" aria-expanded="false" aria-label="Menu" class="group lg:hidden -my-1 -mr-2 inline-flex h-10 w-10 items-center justify-center rounded-full text-ink-700 hover:bg-black/5 transition">
+        <svg class="group-aria-expanded:hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="hidden group-aria-expanded:block" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div id="site-menu" hidden class="lg:hidden mt-2 sm:ml-auto sm:w-80 max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain rounded-3xl glass-light p-2 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.12)]">
+      <ul class="text-[15px]">
+        <li><a href="#features" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Features</a></li>
+        <li><a href="#pillars" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Ecosystem</a></li>
+        <li><a href="#how" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">How it works</a></li>
+        <li><a href="#why" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Why SPLENT</a></li>
+      </ul>
+      <ul class="mt-2 border-t border-black/[0.06] pt-2 text-[15px] font-medium">
+        <li><a href="{{ site.marketplace_url }}" class="flex items-center gap-1.5 rounded-2xl px-4 py-3 text-ink-900 hover:bg-black/5 transition-colors">Marketplace {{ icon_external }}</a></li>
+        <li><a href="{{ site.docs_url }}" class="flex items-center gap-1.5 rounded-2xl px-4 py-3 text-ink-900 hover:bg-black/5 transition-colors">Docs {{ icon_external }}</a></li>
+      </ul>
+      <a href="{{ site.forge_url }}" target="_blank" rel="noreferrer" class="mt-2 flex items-center justify-center gap-2 rounded-full bg-ink-900 px-4 py-3 text-[14px] font-medium text-white hover:bg-ink-800 transition">
+        {{ icon_source }}
+        Source
+      </a>
+    </div>
+  </nav>
 </header>
+<script>
+  /* Mobile menu. The button discloses the panel under the pill and its
+     aria-expanded is the only state (the icon swap is plain CSS through
+     group-aria-expanded). */
+  (function () {
+    var button = document.getElementById("site-menu-button");
+    var menu = document.getElementById("site-menu");
+    if (!button || !menu) return;
+    var bar = button.parentNode;
+    var root = menu.parentNode;
+
+    function isOpen() {
+      return button.getAttribute("aria-expanded") === "true";
+    }
+
+    function setOpen(open) {
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+      menu.hidden = !open;
+    }
+
+    button.addEventListener("click", function () {
+      setOpen(!isOpen());
+    });
+
+    // Following a link closes the panel so it does not cover the section.
+    menu.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setOpen(false);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key !== "Escape" || !isOpen()) return;
+      var focusWasInside = menu.contains(document.activeElement);
+      setOpen(false);
+      if (focusWasInside) button.focus();
+    });
+
+    // A tap anywhere else closes it, and so does tabbing past its last link.
+    document.addEventListener("pointerdown", function (event) {
+      if (isOpen() && !bar.contains(event.target) && !menu.contains(event.target)) setOpen(false);
+    });
+    root.addEventListener("focusout", function (event) {
+      var next = event.relatedTarget;
+      if (isOpen() && next && !root.contains(next)) setOpen(false);
+    });
+
+    // From lg up CSS hides the panel, so drop the open state as well.
+    var wide = window.matchMedia("(min-width: 1024px)");
+    var onWide = function (event) {
+      if (event.matches) setOpen(false);
+    };
+    if (wide.addEventListener) wide.addEventListener("change", onWide);
+    else if (wide.addListener) wide.addListener(onWide);
+  })();
+</script>
