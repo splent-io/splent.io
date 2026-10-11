@@ -1,8 +1,8 @@
-title: "SPLENT — From feature model to running product, in one command"
+title: "SPLENT · From feature model to production"
 description: >-
-  SPLENT is a Software Product Line Engineering Toolkit for building modular
-  web applications in Python. Connect formal variability models to Docker,
-  databases, and migrations — with validation built in.
+  SPLENT is a Software Product Line toolkit for Python. Derive products from
+  validated UVL feature models, then release them to servers that deploy
+  themselves.
 url: "https://splent.io"
 baseurl: ""
 lang: en
@@ -42,10 +42,9 @@ social:
 twitter:
   card: summary_large_image
 
-# 1200x630 social preview image (relative to site.url).
-# Replace with a branded og-image.png when the asset is ready — for now we
-# reuse the logo SVG; many scrapers accept it.
-image: /splent_logo.svg
+# 1200x630 social preview. A PNG, since LinkedIn, X and Slack do not render
+# an SVG preview.
+image: /og-image.png
 
 logo: /splent_logo_dark.svg
 

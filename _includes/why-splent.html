@@ -6,7 +6,7 @@
         Variability shouldn't be a maintenance tax.
       </h2>
       <p class="mt-5 text-[16.5px] text-ink-700/80 leading-relaxed">
-        Most teams reach for duplication, feature flags, or microservices. SPLENT offers a fourth option —
+        Most teams reach for duplication, feature flags or microservices. SPLENT offers a fourth option,
         a variability model that drives the infrastructure.
       </p>
     </div>
@@ -36,7 +36,7 @@
       <div>
         <h3 class="text-[13px] font-semibold uppercase tracking-[0.18em] text-emerald-600/80">The SPLENT way</h3>
         <ul class="mt-5 space-y-4">
-          {% assign answers = "A formal model, not a folder of branches|||UVL defines features and constraints explicitly. The model is checked for satisfiability before a single container starts.&&Composition is mechanical, not tribal|||Docker Compose, environments and migrations are merged by the toolkit — deterministic, auditable, reproducible.&&One pipeline, every environment|||product:derive validates, composes and launches. Dev and prod share the same path. Problems surface before Docker." | split: "&&" %}
+          {% assign answers = "A formal model, not a folder of branches|||UVL defines features and constraints explicitly. The model is checked for satisfiability before a single container starts.&&Composition is mechanical, not tribal|||Docker Compose files, environments and migrations are merged by the toolkit, the same way every time, so you can audit and reproduce them.&&One pipeline, every environment|||product:derive validates, composes and launches, and product:release ships what was derived. Dev and prod share the same path, and problems surface before Docker." | split: "&&" %}
           {% for a in answers %}
             {% assign parts = a | split: "|||" %}
             <li class="rounded-2xl bg-white p-5 border border-emerald-500/10 shadow-[0_1px_0_rgba(0,0,0,0.03)]">

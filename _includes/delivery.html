@@ -1,0 +1,70 @@
+<section id="delivery" class="relative overflow-hidden bg-ink-900 text-white noise">
+  <div class="pointer-events-none absolute inset-0 -z-0">
+    <div class="absolute -top-40 right-[-10%] h-[520px] w-[820px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(16,91,153,0.38),transparent_60%)] blur-3xl"></div>
+    <div class="absolute bottom-[-15%] left-[-8%] h-[380px] w-[380px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(254,206,62,0.14),transparent_60%)] blur-3xl"></div>
+    <div class="absolute inset-0 grid-bg opacity-60"></div>
+  </div>
+
+  <div class="relative mx-auto max-w-6xl px-5 py-28 sm:py-36">
+    <div class="max-w-2xl">
+      <div class="text-[12.5px] font-medium uppercase tracking-[0.18em] text-brand-200">Delivery</div>
+      <h2 class="mt-4 text-[34px] sm:text-5xl leading-[1.05] font-semibold tracking-[-0.025em] gradient-text">
+        A release is a deployment.
+      </h2>
+      <p class="mt-5 text-[16.5px] text-white/60 leading-relaxed">
+        Every product carries the bundle a server needs. The server has Git and Docker and nothing else,
+        no workspace and no SPLENT. With the autodeploy feature it keeps itself up to date.
+      </p>
+    </div>
+
+    <div class="mt-14 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-start">
+      <ul class="space-y-6">
+        {%- assign points = "A self-contained bundle|||deploy/ holds the Compose file, an example environment and a README. The server clones the repository, copies the example and starts it.&&An image you can rebuild|||Built from the release commit. The framework, the CLI and every feature are pinned in pyproject.toml, and every third-party package in a lock file.&&Unprivileged at runtime|||The app runs as a user of its own. The container starts as root only to hand its volumes over.&&Deploys and rolls back on its own|||With the autodeploy feature the server follows the stable channel. It backs up the database first and goes back when a release does not start." | split: "&&" -%}
+        {%- for p in points -%}
+          {%- assign parts = p | split: "|||" %}
+          <li class="flex items-start gap-4">
+            <div class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-400/10 text-emerald-300 ring-1 ring-emerald-300/20">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            </div>
+            <div>
+              <div class="text-[16px] font-semibold tracking-tight text-white">{{ parts[0] }}</div>
+              <p class="mt-1.5 text-[14.5px] leading-relaxed text-white/60">{{ parts[1] }}</p>
+            </div>
+          </li>
+        {%- endfor %}
+        <li>
+          <a href="{{ site.docs_url }}/foundations/continuous-delivery" class="group inline-flex items-center gap-2 text-[14px] font-medium text-brand-200 hover:text-white transition-colors">
+            How continuous delivery works in SPLENT
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:translate-x-0.5 transition-transform"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <div class="relative min-w-0">
+        <div class="absolute -inset-6 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(16,91,153,0.35),transparent_60%)] blur-2xl"></div>
+        <div class="glass rounded-2xl overflow-hidden shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]">
+          <div class="flex items-center gap-1.5 px-4 py-3 border-b border-white/5 bg-black/30">
+            <span class="h-3 w-3 rounded-full bg-[#ff5f57]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#febc2e]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#28c840]"></span>
+            <span class="ml-3 text-[11.5px] text-white/40 font-mono tracking-wide">server and laptop</span>
+          </div>
+          <pre class="px-5 py-5 font-mono text-[12.5px] leading-[1.7] text-white/85 whitespace-pre overflow-x-auto bg-[#0b0d13]"><span class="text-white/40"># On the server, once</span>
+git clone https://git.splent.io/my-org/my_first_app.git
+cd my_first_app/deploy
+cp .env.example .env   <span class="text-white/40"># fill in the required values</span>
+docker compose up -d
+
+<span class="text-white/40"># On your laptop, for every release</span>
+splent product:release 1.1.0
+<span class="text-brand-300">  docker   git.splent.io/my-org/my_first_app:stable</span>
+<span class="text-emerald-400">  my_first_app v1.1.0 released.</span>
+
+<span class="text-white/40"># With autodeploy, the server sees the new</span>
+<span class="text-white/40"># :stable, backs up the database and swaps</span>
+<span class="text-white/40"># the container.</span></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

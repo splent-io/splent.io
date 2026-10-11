@@ -1,0 +1,63 @@
+{%- comment -%}
+  Feature counts from each product's pyproject.toml (features plus
+  features_prod) on 2026-10-11. Update them when the products change.
+{%- endcomment -%}
+<section id="built" class="relative bg-white">
+  <div class="mx-auto max-w-6xl px-5 py-28 sm:py-36">
+    <div class="max-w-2xl">
+      <div class="text-[12.5px] font-medium uppercase tracking-[0.18em] text-brand-600">Built with SPLENT</div>
+      <h2 class="mt-4 text-[34px] sm:text-5xl leading-[1.05] font-semibold tracking-[-0.025em] gradient-text-light">
+        Real lines, real products.
+      </h2>
+      <p class="mt-5 text-[16.5px] text-ink-700/80 leading-relaxed">
+        These product lines are published on UVLHub, and these products are derived from them.
+        Products of one line run the same released features, so they improve together.
+      </p>
+    </div>
+
+    <div class="mt-14 grid grid-cols-1 lg:grid-cols-3 gap-5">
+      <a href="{{ site.marketplace_url }}" class="group relative flex flex-col rounded-3xl border border-black/[0.08] bg-white p-7 hover-lift shadow-[0_1px_0_rgba(0,0,0,0.03)] hover:shadow-[0_20px_50px_-25px_rgba(16,91,153,0.35)]">
+        <div class="flex items-center justify-between">
+          <span class="font-mono text-[12px] text-brand-600">marketplace_spl</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-ink-700/40 group-hover:text-brand-600 transition-colors" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </div>
+        <h3 class="mt-4 text-[20px] font-semibold tracking-tight text-ink-900">SPLENT Marketplace</h3>
+        <p class="mt-3 text-[14.5px] leading-relaxed text-ink-700/75">
+          12 features. Runs at marketplace.splent.io and deploys itself through the autodeploy feature its configuration includes.
+        </p>
+        <div class="mt-auto pt-6 flex flex-wrap gap-2 text-[12px]">
+          <span class="rounded-full bg-emerald-500/10 px-2.5 py-1 font-medium text-emerald-700">In production</span>
+          <span class="rounded-full bg-black/[0.04] px-2.5 py-1 text-ink-700/70">autodeploy</span>
+        </div>
+      </a>
+
+      <div class="relative flex flex-col rounded-3xl border border-black/[0.08] bg-white p-7 shadow-[0_1px_0_rgba(0,0,0,0.03)]">
+        <span class="font-mono text-[12px] text-brand-600">cms_spl</span>
+        <h3 class="mt-4 text-[20px] font-semibold tracking-tight text-ink-900">DiversoLab and InnoSoft websites</h3>
+        <p class="mt-3 text-[14.5px] leading-relaxed text-ink-700/75">
+          Two sites from one line, with 26 and 23 features. 18 of them are the same features, released once.
+        </p>
+        <div class="mt-auto pt-6 flex flex-wrap gap-2 text-[12px]">
+          <span class="rounded-full bg-black/[0.04] px-2.5 py-1 text-ink-700/70">2 products</span>
+          <span class="rounded-full bg-black/[0.04] px-2.5 py-1 text-ink-700/70">18 shared features</span>
+        </div>
+      </div>
+
+      <div class="relative flex flex-col rounded-3xl border border-black/[0.08] bg-white p-7 shadow-[0_1px_0_rgba(0,0,0,0.03)]">
+        <span class="font-mono text-[12px] text-brand-600">openwiki_spl</span>
+        <h3 class="mt-4 text-[20px] font-semibold tracking-tight text-ink-900">EGC and ISIA course wikis</h3>
+        <p class="mt-3 text-[14.5px] leading-relaxed text-ink-700/75">
+          Wikis for two courses at the Universidad de Sevilla, with 11 and 10 features, 9 of them shared.
+        </p>
+        <div class="mt-auto pt-6 flex flex-wrap gap-2 text-[12px]">
+          <span class="rounded-full bg-black/[0.04] px-2.5 py-1 text-ink-700/70">2 products</span>
+          <span class="rounded-full bg-black/[0.04] px-2.5 py-1 text-ink-700/70">9 shared features</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="mt-8 text-[14px] text-ink-700/65">
+      The tutorials use a fourth line, sample_splent_spl, to derive a first product in minutes.
+    </p>
+  </div>
+</section>

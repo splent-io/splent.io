@@ -4,7 +4,7 @@
   the logo plus a menu button that opens a panel with every link.
 {%- endcomment -%}
 {%- capture icon_external -%}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>{%- endcapture -%}
-{%- capture icon_source -%}<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2c-3.34.73-4.04-1.61-4.04-1.61-.54-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.39 1.24-3.23-.13-.3-.54-1.53.11-3.18 0 0 1-.32 3.3 1.23a11.49 11.49 0 0 1 6 0c2.28-1.55 3.28-1.23 3.28-1.23.66 1.65.25 2.88.12 3.18.77.84 1.24 1.92 1.24 3.23 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>{%- endcapture -%}
+{%- capture icon_source -%}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7"/><path d="M18 10.5c0 4-6 3.5-10.5 6"/></svg>{%- endcapture -%}
 <header class="fixed top-0 inset-x-0 z-50">
   <nav aria-label="Main" class="mx-auto max-w-6xl px-4 pt-4">
     <div class="glass-light flex items-center justify-between rounded-full px-4 py-2.5 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.12)]">
@@ -14,9 +14,10 @@
 
       <ul class="hidden lg:flex items-center gap-7 text-[13.5px] text-ink-700">
         <li><a href="#features" class="text-ink-600/80 hover:text-ink-900 transition-colors">Features</a></li>
-        <li><a href="#pillars" class="text-ink-600/80 hover:text-ink-900 transition-colors">Ecosystem</a></li>
         <li><a href="#how" class="text-ink-600/80 hover:text-ink-900 transition-colors">How it works</a></li>
-        <li><a href="#why" class="text-ink-600/80 hover:text-ink-900 transition-colors">Why SPLENT</a></li>
+        <li><a href="#delivery" class="text-ink-600/80 hover:text-ink-900 transition-colors">Delivery</a></li>
+        <li><a href="#built" class="text-ink-600/80 hover:text-ink-900 transition-colors">Showcase</a></li>
+        <li><a href="#pillars" class="text-ink-600/80 hover:text-ink-900 transition-colors">Ecosystem</a></li>
       </ul>
 
       <div class="hidden lg:flex items-center gap-2">
@@ -43,9 +44,10 @@
     <div id="site-menu" hidden class="lg:hidden mt-2 sm:ml-auto sm:w-80 max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain rounded-3xl glass-light p-2 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.12)]">
       <ul class="text-[15px]">
         <li><a href="#features" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Features</a></li>
-        <li><a href="#pillars" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Ecosystem</a></li>
         <li><a href="#how" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">How it works</a></li>
-        <li><a href="#why" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Why SPLENT</a></li>
+        <li><a href="#delivery" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Delivery</a></li>
+        <li><a href="#built" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Showcase</a></li>
+        <li><a href="#pillars" class="block rounded-2xl px-4 py-3 text-ink-700 hover:bg-black/5 hover:text-ink-900 transition-colors">Ecosystem</a></li>
       </ul>
       <ul class="mt-2 border-t border-black/[0.06] pt-2 text-[15px] font-medium">
         <li><a href="{{ site.marketplace_url }}" class="flex items-center gap-1.5 rounded-2xl px-4 py-3 text-ink-900 hover:bg-black/5 transition-colors">Marketplace {{ icon_external }}</a></li>

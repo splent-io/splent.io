@@ -4,18 +4,23 @@
   var mount = document.getElementById("splent-terminal");
   if (!mount) return;
 
+  // Real commands and lines they print (the first product tutorial and a
+  // release), shortened. No line here is made up.
   var script = [
-    { kind: "prompt", text: "splent feature:install splent-io/splent_feature_auth --pinned" },
-    { kind: "out",    text: "→ resolving UVL constraints...", tone: "dim" },
-    { kind: "out",    text: "✓ feature pinned @ 1.4.2", tone: "ok" },
-    { kind: "prompt", text: "splent feature:install splent-io/splent_feature_profile --pinned" },
-    { kind: "out",    text: "✓ feature pinned @ 0.9.1", tone: "ok" },
+    { kind: "prompt", text: "splent product:create my_first_app" },
+    { kind: "out",    text: "  UVL cached at .splent_cache/spls/sample_splent_spl@v4/", tone: "dim" },
+    { kind: "prompt", text: "splent product:configure" },
+    { kind: "out",    text: "    ✓ auth  (mandatory)", tone: "ok" },
+    { kind: "out",    text: "    ✓ redis  (auto-selected by dependency)", tone: "ok" },
+    { kind: "out",    text: "  Validating configuration... satisfiable", tone: "info" },
     { kind: "prompt", text: "splent product:derive --dev" },
-    { kind: "out",    text: "▸ validating model (UVL satisfiability)", tone: "info" },
-    { kind: "out",    text: "▸ checking contract compatibility", tone: "info" },
-    { kind: "out",    text: "▸ merging docker-compose + env", tone: "info" },
-    { kind: "out",    text: "▸ applying migrations in dependency order", tone: "info" },
-    { kind: "out",    text: "✓ product ready — http://localhost:5000", tone: "ok" }
+    { kind: "out",    text: "  validate UVL configuration is satisfiable", tone: "info" },
+    { kind: "out",    text: "  contract no conflicts detected", tone: "info" },
+    { kind: "out",    text: "  URL: http://localhost:5591", tone: "ok" },
+    { kind: "prompt", text: "splent product:release 1.0.0" },
+    { kind: "out",    text: "  tag      v1.0.0 pushed to origin", tone: "info" },
+    { kind: "out",    text: "  docker   git.splent.io/my-org/my_first_app:stable", tone: "info" },
+    { kind: "out",    text: "  my_first_app v1.0.0 released.", tone: "ok" }
   ];
 
   var toneClass = function (tone) {
