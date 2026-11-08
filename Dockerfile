@@ -4,7 +4,7 @@
 # with livereload. For production GitHub Pages, `npm run tailwind:build`
 # produces the static CSS that Jekyll bundles.
 
-FROM ruby:3.2
+FROM ruby:3.2.11@sha256:d3bcbd845d26ae1efafcc987f641aa9ac796267b9b857e0f196a2b05070c8330
 
 ENV LC_ALL=C.UTF-8 LANG=en_US.UTF-8 LANGUAGE=en_US.UTF-8
 WORKDIR /usr/src/app

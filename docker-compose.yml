@@ -3,6 +3,7 @@ services:
     build:
       context: ./
     image: splent-landing:jekyll
+    pull_policy: build
     container_name: splent-landing
     ports:
       - "4000:4000"
