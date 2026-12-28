@@ -33,7 +33,7 @@
           </li>
         {%- endfor %}
         <li>
-          <a href="{{ site.docs_url }}/foundations/continuous-delivery" class="group inline-flex items-center gap-2 text-[14px] font-medium text-brand-200 hover:text-white transition-colors">
+          <a href="{{ site.docs_url }}/foundations/continuous-delivery" class="group inline-flex items-center py-2 gap-2 text-[14px] font-medium text-brand-200 hover:text-white transition-colors">
             How continuous delivery works in SPLENT
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:translate-x-0.5 transition-transform"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
@@ -47,22 +47,22 @@
             <span class="h-3 w-3 rounded-full bg-[#ff5f57]"></span>
             <span class="h-3 w-3 rounded-full bg-[#febc2e]"></span>
             <span class="h-3 w-3 rounded-full bg-[#28c840]"></span>
-            <span class="ml-3 text-[11.5px] text-white/40 font-mono tracking-wide">server and laptop</span>
+            <span class="ml-3 text-[11.5px] text-white/65 font-mono tracking-wide">server and laptop</span>
           </div>
-          <pre class="px-5 py-5 font-mono text-[12.5px] leading-[1.7] text-white/85 whitespace-pre overflow-x-auto bg-[#0b0d13]"><span class="text-white/40"># On the server, once</span>
+          <pre class="px-5 py-5 font-mono text-[12.5px] leading-[1.7] text-white/85 whitespace-pre overflow-x-auto bg-[#0b0d13]"><span class="text-white/65"># On the server, once</span>
 git clone https://git.splent.io/my-org/my_first_app.git
 cd my_first_app/deploy
-cp .env.example .env   <span class="text-white/40"># fill in the required values</span>
+cp .env.example .env   <span class="text-white/65"># fill in the required values</span>
 docker compose up -d
 
-<span class="text-white/40"># On your laptop, for every release</span>
+<span class="text-white/65"># On your laptop, for every release</span>
 splent product:release 1.1.0
 <span class="text-brand-300">  docker   git.splent.io/my-org/my_first_app:stable</span>
 <span class="text-emerald-400">  my_first_app v1.1.0 released.</span>
 
-<span class="text-white/40"># With autodeploy, the server sees the new</span>
-<span class="text-white/40"># :stable, backs up the database and swaps</span>
-<span class="text-white/40"># the container.</span></pre>
+<span class="text-white/65"># With autodeploy, the server sees the new</span>
+<span class="text-white/65"># :stable, backs up the database and swaps</span>
+<span class="text-white/65"># the container.</span></pre>
         </div>
       </div>
     </div>

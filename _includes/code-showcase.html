@@ -1,4 +1,4 @@
-<section id="how" class="relative bg-white">
+<section id="how" class="surface relative bg-white">
   <div class="mx-auto max-w-6xl px-5 py-28 sm:py-36">
     <div class="max-w-3xl">
       <div class="text-[12.5px] font-medium uppercase tracking-[0.18em] text-brand-600">How it works</div>
@@ -20,7 +20,7 @@
               <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-white/20"></span>
               <span class="font-mono text-[11.5px] text-white/55 truncate">marketplace_spl.uvl</span>
             </div>
-            <span class="text-[11px] text-white/40 text-right">The line marketplace.splent.io is derived from</span>
+            <span class="text-[11px] text-white/65 text-right">The line marketplace.splent.io is derived from</span>
           </div>
           {%- comment -%}
             The published model (UVLHub, version 2), with the package
@@ -45,7 +45,7 @@
             apikeys
             spl_registry
             autodeploy
-            <span class="text-white/40">...</span>
+            <span class="text-white/65">...</span>
 constraints
     spl_registry =&gt; apikeys
     session_redis =&gt; redis
@@ -61,22 +61,22 @@ constraints
               <span class="h-2.5 w-2.5 rounded-full bg-white/20"></span>
               <span class="font-mono text-[11.5px] text-white/55">terminal</span>
             </div>
-            <span class="text-[11px] text-white/40 text-right">From the tutorials</span>
+            <span class="text-[11px] text-white/65 text-right">From the tutorials</span>
           </div>
-          <pre class="px-5 py-5 font-mono text-[12.5px] leading-[1.65] text-white/85 whitespace-pre overflow-x-auto"><span class="text-white/40"># 1. Choose a product line</span>
+          <pre class="px-5 py-5 font-mono text-[12.5px] leading-[1.65] text-white/85 whitespace-pre overflow-x-auto"><span class="text-white/65"># 1. Choose a product line</span>
 splent spl:list
 
-<span class="text-white/40"># 2. Create a product and configure it</span>
+<span class="text-white/65"># 2. Create a product and configure it</span>
 splent product:create my_first_app
 splent product:select my_first_app
 splent product:configure
 <span class="text-emerald-400">  Validating configuration... satisfiable</span>
 
-<span class="text-white/40"># 3. Derive it</span>
+<span class="text-white/65"># 3. Derive it</span>
 splent product:derive --dev
 <span class="text-emerald-400">  URL: http://localhost:5591</span>
 
-<span class="text-white/40"># 4. Release it</span>
+<span class="text-white/65"># 4. Release it</span>
 splent product:release 1.0.0
 <span class="text-emerald-400">  my_first_app v1.0.0 released.</span></pre>
         </div>
