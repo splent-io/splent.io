@@ -1,7 +1,7 @@
 <footer class="surface bg-white border-t border-black/[0.06]">
   <div class="mx-auto max-w-6xl px-5 sm:px-9 py-16">
-    <div class="grid grid-cols-2 md:grid-cols-5 gap-10">
-      <div class="col-span-2 md:col-span-1">
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-10 lg:gap-x-8">
+      <div class="col-span-2 md:col-span-3 lg:col-span-1">
         <img src="{{ '/splent_logo_dark.svg' | relative_url }}" alt="SPLENT" style="height: 26px; width: auto;" draggable="false">
         <p class="mt-4 text-[13.5px] text-ink-700/75 leading-relaxed max-w-xs">
           Software Product Line Engineering Toolkit, from feature model to production.
@@ -9,7 +9,7 @@
       </div>
 
       <div>
-        <div class="text-[12px] font-semibold uppercase tracking-[0.18em] text-ink-700/80">Product</div>
+        <div class="text-[12px] font-semibold uppercase tracking-[0.18em] text-ink-700/80">Overview</div>
         <ul class="mt-4 space-y-2.5">
           <li><a href="#features" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Features</a></li>
           <li><a href="#how" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">How it works</a></li>
@@ -17,7 +17,17 @@
           <li><a href="#built" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Showcase</a></li>
           <li><a href="#pillars" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Ecosystem</a></li>
           <li><a href="#why" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Why SPLENT</a></li>
-          <li><a href="{{ site.marketplace_url }}" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Marketplace</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="text-[12px] font-semibold uppercase tracking-[0.18em] text-ink-700/80">Marketplace</div>
+        <ul class="mt-4 space-y-2.5">
+          <li><a href="{{ site.marketplace_url }}/marketplace" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Features</a></li>
+          <li><a href="{{ site.marketplace_url }}/marketplace/spls" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Product lines</a></li>
+          <li><a href="{{ site.marketplace_url }}/marketplace/products" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Products</a></li>
+          <li><a href="{{ site.marketplace_url }}/configurator" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Configurator</a></li>
+          <li><a href="{{ site.marketplace_url }}/marketplace/publish" class="text-[14px] text-ink-700/85 hover:text-ink-900 transition-colors">Publish</a></li>
         </ul>
       </div>
 
